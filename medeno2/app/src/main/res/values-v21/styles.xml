@@ -1,0 +1,23 @@
+<resources>
+            <style name="AppTheme.NoActionBar">
+            <item name="windowActionBar">false</item>
+            <item name="windowNoTitle">true</item>
+            <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+            <item name="android:statusBarColor">@android:color/transparent</item>
+            </style>
+    <style name="CustomCheckBox">
+        <item name="android:theme">@style/CheckBoxAppTheme</item>
+    </style>
+
+    <style name="CheckBoxAppTheme">
+        <item name="android:colorAccent">
+            @color/theFillColorInCheckedState
+        </item>
+        <item name="android:colorControlNormal">
+            @color/theBorderColorInUncheckedState
+        </item>
+        <item name="android:colorControlHighlight">
+            @color/theBackgroundColorWhenFocusingTheCheckBox
+        </item>
+    </style>
+</resources>

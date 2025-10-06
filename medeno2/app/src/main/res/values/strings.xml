@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Medeno</string>
+    <string name="action_settings">username:</string>
+    <string name="Fragebogen_versenden">Fragebogen versenden</string>
+    <string name="Frage">Frage</string>
+    <string name="Projektleiter">Projekt-Manager</string>
+    <string name="AppDesign">App-Design</string>
+    <string name="AppEntwicklung">App-Entwicklung</string>
+    <string name="BackEnd">Back-End</string>
+    <string name="Ansprechpartner">Ansprechpartner:</string>
+    <string name="Entwicklerteam">Entwicklerteam:</string>
+    <string name="nächste_Frage">   nächste Frage   </string>
+    <string name="Fragebogen">Fragebogen</string>
+    <string name="Info">Info</string>
+    <string name="Einführungssatz">Eine App für die Mediennutzungs-    forschung</string>
+    <string name="Username">Username:</string>
+    <string name="Tage">Tage</string>
+    <string name="Tag">Tag</string>
+    <string name="Stunde">Std</string>
+    <string name="Minute">Min</string>
+    <string name="Sekunde">Sek</string>
+    <string name="installiert">installiert</string>
+    <string name="genrischeFragebogen">Der generische Fragebogen wird verwendet - Bitte wende dich an die Studienleitung</string>
+    <string name="Fehler">Hier ist etwas schief gelaufen - Bitte wenden Sie sich an die Studiengangsleitung</string>
+    <string name="Klicke"></string>
+    <string name="AntwortbogenVersendet">Antwortbogen wurden versendet</string>
+</resources>
+

@@ -1,0 +1,36 @@
+<?php>
+
+
+	$text = $_POST["text2"]; 
+
+
+	if($text != null){
+				
+		$filename = $text.'.txt';
+
+
+		if (file_exists($filename)) {
+
+    		
+
+    		$data = fopen($filename, "r");
+
+
+
+ 			while(!feof($data)){
+                             echo fgets($data);
+                        }
+			
+
+			fclose($data);
+			
+
+		} else {
+    		echo ("Die Datei filename existiert nicht");
+		}
+
+	} else {
+		echo("Kein Text empfangen.");									
+	}
+
+?>

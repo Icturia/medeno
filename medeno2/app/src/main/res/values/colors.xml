@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1a237e</color>
+    <color name="colorPrimaryDark">#021483</color>
+    <color name="colorAccent">#f7f5f6</color>
+    <color name="theFillColorInCheckedState">#ec0277</color>
+    <color name="theBorderColorInUncheckedState">#840c48</color>
+    <color name="theBackgroundColorWhenFocusingTheCheckBox">#0b0106</color>
+    <color name="ListColor">#ceebfe</color>
+
+
+</resources>

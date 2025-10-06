@@ -1,0 +1,22 @@
+<?php>
+
+	$text = $_POST["text1"]; 													
+
+	if($text != null){ 															
+		echo("Text empfangen");													
+		$date = date("YmdHis"); 										
+		$datName = $date.'_data.txt';											
+
+		$logfile = fopen($datName, "x"); 											
+		if ($logfile == FALSE){ 													
+			echo("Datei konnte nicht erstellt werden ");		
+		} else {
+			fwrite($logfile,$text."\n"); 									
+			fclose($logfile); 												
+		}
+
+	} else {
+		echo("Kein Text empfangen.");									
+	}
+
+?>

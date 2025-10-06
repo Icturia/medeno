@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medeno</string>
+    <string name="Ansprechpartner">interlocuteur:</string>
+    <string name="Entwicklerteam">équipe développeur: </string>
+    <string name="AppEntwicklung">app développement </string>
+    <string name="Frage">question</string>
+    <string name="Fragebogen_versenden">expédier enquête</string>
+    <string name="Projektleiter">project gérante </string>
+    <string name="AppDesign">app design</string>
+    <string name="BackEnd">back end</string>
+    <string name="action_settings">username:</string>
+    <string name="nächste_Frage">ensuite question</string>
+    <string name="Info">info</string>
+    <string name="Fragebogen">enquête</string>
+    <string name="Username">Username:</string>
+    <string name="Satz_Splash">App for research of media use</string>
+    <string name="Einführungssatz">App for research of media use</string>
+    <string name="Minute">min</string>
+    <string name="Sekunde">sec</string>
+    <string name="Stunde">hrs</string>
+    <string name="Tag">day</string>
+    <string name="Tage">days</string>
+    <string name="installiert">installed</string>
+    <string name="vor">past</string>
+    <string name="AntwortbogenVersendet">survey has been send</string>
+    <string name="Fehler">An error occured. Please contact your reference person</string>
+    <string name="genrischeFragebogen">The generic survey will be used. Please contact your reference person.</string>
+</resources>
